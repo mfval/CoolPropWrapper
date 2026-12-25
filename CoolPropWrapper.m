@@ -155,7 +155,7 @@ classdef CoolPropWrapper < handle
                         end
 
                         % Error if multiple +CoolPropWrapper dirs are found
-                        if numel(loc) > 1
+                        if numel(coolpropwrapper_dir) > 1
                             error('Multiple +CoolPropWrapper directories found');
                         end
                             
